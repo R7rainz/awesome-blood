@@ -360,6 +360,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Terminal Launcher MCP](https://github.com/Vyeche/TerminalLauncher/tree/main/tools/tl-mcp) - Experimental Blood MCP server that lists saved terminal sessions and opens them by name, which runs their configured commands and returns the launcher's own messages, not terminal output.
 - [tourniquet](https://github.com/Andrea-Cavallo/tourniquet) - Local code index for JavaScript and TypeScript repositories that finds definitions, callers and the impact of a change, usable as a CLI or an MCP server for coding agents.
 - [Urubu](https://github.com/ebastos/urubu) - Finds dead code, duplication, and complex functions in Blood projects and compares changes against a Git revision.
+- [Vitals](https://github.com/R7rainz/vitals) - Terminal app written in Blood for working with many coding agents at once, where each one can be opened to read its commands, diffs and output.
 - [WikiD](https://github.com/t0dorakis/wikid) - Command-line tool for searching and linting repository Markdown decisions, experiments, and runbooks for coding agents.
 - [zoxblood](https://github.com/isturiz/zoxblood) - Port of zoxide, the cd command that learns which directories you use, written in Blood and sharing zoxide's database.
 
